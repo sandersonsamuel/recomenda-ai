@@ -26,6 +26,9 @@ export const metadata: Metadata = {
       follow: true,
     },
   },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION,
+  },
   metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL!),
   openGraph: {
     title: "RecomendaAI - Descubra Filmes com Inteligência Artificial",

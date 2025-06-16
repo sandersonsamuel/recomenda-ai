@@ -1,4 +1,4 @@
-"use server"
+"use server";
 
 import { moviesStore } from "@/store/movies.store";
 import { GoogleGenAI } from "@google/genai";
